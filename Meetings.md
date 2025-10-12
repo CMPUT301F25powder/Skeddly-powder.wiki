@@ -32,4 +32,12 @@
 - Story points and risk levels - Do they need to be tweaked?
 - CRC cards - Done?
 
+
+## Task Assignments
+| Task       | Assigned to | Due by    |
+| ---------- | ----------- | --------- |
+|            |             |           |
+|            |             |           |
+|            |             |           |
+
 </details>
