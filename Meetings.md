@@ -1,10 +1,19 @@
+# Questions
+- What did you do?
+- What are you going to do?
+- What is blocking you?
+
+---
+
+# Meetings
+
 <details>
 <summary>Meeting 1</summary>
 
-# Meeting 1
+## Meeting #1
 - Date: 2025-10-08
 
-## Agenda
+### Agenda
 - Met with our TA Tayyib and clarified questions about Project Part 2 deliverables
 - Discussed what format and how we should create the backlog, mockups, and crc cards.
 
@@ -23,17 +32,18 @@
 <details>
 <summary>Meeting 2</summary>
 
-# Meeting 2
+## Meeting #2
 
 - Date: 2025-10-15
 
-## Agenda
+### Agenda
 - Discuss UI Mockups (hopefully complete?)
 - Story points and risk levels - Do they need to be tweaked?
 - CRC cards - Done?
+- Do we want to meet at any other times?
 
 
-## Task Assignments
+### Task Assignments
 | Task       | Assigned to | Due by    |
 | ---------- | ----------- | --------- |
 |            |             |           |
