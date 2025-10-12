@@ -1,3 +1,6 @@
+<details>
+<summary>Meeting 1</summary>
+
 # Meeting 1
 - Date: 2025-10-08
 
@@ -15,10 +18,18 @@
 - Object Oriented Analysis
     - Use GitHub wiki + markdown tables to format CRC cards (were shown examples of this)
 
+</details>
+
+<details>
+<summary>Meeting 2</summary>
+
 # Meeting 2
+
 - Date: 2025-10-15
 
 ## Agenda
 - Discuss UI Mockups (hopefully complete?)
 - Story points and risk levels - Do they need to be tweaked?
 - CRC cards - Done?
+
+</details>
