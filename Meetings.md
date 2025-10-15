@@ -39,7 +39,8 @@
 ### Agenda
 - Discuss UI Mockups (hopefully complete?)
 - Story points and risk levels - Do they need to be tweaked?
-- CRC cards - Done?
+- CRC cards
+    - Database class and firebase? MVC?
 - Do we want to meet at any other times?
 
 
