@@ -65,6 +65,8 @@
 <details>
 <summary>Meeting 3</summary>
 
+## Meeting #3
+
 - Date: 2025-10-22
 
 ### Agenda
