@@ -44,6 +44,35 @@
 - Do we want to meet at any other times?
 
 
+### Discussed
+- UI Mockups
+    - Jacky will go through user stories and see which ones aren't covered yet in the UI
+- Backlog
+    - We will discuss which ones should be done by which milestone
+- CRC Cards
+    - Tayyib said that they look good so they should be done.
+
+
+### Task Assignments
+| Task       | Assigned to | Due by    |
+| ---------- | ----------- | --------- |
+| See which user stories are not yet covered in UI Mockup | Jacky | ASAP |
+| Finish UI Mockup based on previous info | Everyone | Sunday Oct 19 |
+|            |             |           |
+
+</details>
+
+<details>
+<summary>Meeting 3</summary>
+
+- Date: 2025-10-22
+
+### Agenda
+- Starting work on Project Part 3
+- Assigning user stories to everyone
+- US 01.07.01
+    - What does it mean? Can we still initially sign up with Username and Password? And then just remember on future app launches?
+
 ### Task Assignments
 | Task       | Assigned to | Due by    |
 | ---------- | ----------- | --------- |
