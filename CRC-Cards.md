@@ -77,4 +77,9 @@
 | ---------------- | ------------- |
 | Interact with Firestore to store data about users, events, notifications, etc | User
 | Abstract details of using Firestore into a simple usable class | Event
-| | Inbox
+| Notify listeners when information is updated in the database | Inbox
+
+
+**NOTE1: Many database instances could be instantiated (ex. one for users, events, notifications, etc).
+
+**NOTE2: Depending on actual implementation needs, database could be inherited from and extended per the needs of each type of stored data (users, events, notifications).
