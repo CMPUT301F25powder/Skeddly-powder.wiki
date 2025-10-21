@@ -57,7 +57,7 @@
 | Task       | Assigned to | Due by    |
 | ---------- | ----------- | --------- |
 | See which user stories are not yet covered in UI Mockup | Jacky | ASAP |
-| Finish UI Mockup based on previous info | Everyone | Sunday Oct 19 |
+| Finish UI Mockup based on previous info | Everyone | Oct 20 |
 |            |             |           |
 
 </details>
