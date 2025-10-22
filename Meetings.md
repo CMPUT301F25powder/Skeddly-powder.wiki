@@ -74,6 +74,17 @@
 - Assigning user stories to everyone
 - US 01.07.01
     - What does it mean? Can we still initially sign up with Username and Password? And then just remember on future app launches?
+- Tasks
+    - Create XML from Figma Mockup (doesn't have to be beautiful at first, as long as all key elements are there)
+    - Database and Firebase?
+    - Creating Model classes
+    - Two activities (login and main) (depends on XML)
+    - Fragments for every other view (depends on XML)
+- Start work on User Stories after all that is done?
+- GitHub and Branches
+    - Create a seperate branch for each new feature
+    - Submit a pull request and write a nice description
+    - Needs to be reviewed by 2 people (you can request specific people)
 
 ### Task Assignments
 | Task       | Assigned to | Due by    |
