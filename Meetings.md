@@ -74,6 +74,10 @@
 - Assigning user stories to everyone
 - US 01.07.01
     - What does it mean? Can we still initially sign up with Username and Password? And then just remember on future app launches?
+- PP3 Deliverables
+    - UML is required for all classes. We can make them as we go (use DrawIO, file is in shared drive)
+    - Update backlog as we go
+    - Need some kind of server connectivity
 - Tasks
     - Create XML from Figma Mockup (doesn't have to be beautiful at first, as long as all key elements are there)
     - Database and Firebase?
