@@ -91,10 +91,6 @@
     - Needs to be reviewed by 2 people (you can request specific people)
 
 ### Task Assignments
-| Task       | Assigned to | Due by    |
-| ---------- | ----------- | --------- |
-|            |             |           |
-|            |             |           |
-|            |             |           |
+- See Sprint 1 on [[Sprints|Sprints]]
 
 </details>
