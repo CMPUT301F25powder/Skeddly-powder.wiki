@@ -104,7 +104,7 @@ Unit tests, UML, etc
 
 **Finish by Nov 5 before next meeting.**
 
-**If you work on something with someone, when you commit, make sure to [Co-Author](https://docs.github.com/en/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/creating-a-commit-with-multiple-authors) everyone!**
+**If you work on something with someone, when you commit, make sure to [Co-Author](https://docs.github.com/en/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/creating-a-commit-with-multiple-authors) those who you worked with!**
 
 ## @everyone tasks
 - Maintaining UML
