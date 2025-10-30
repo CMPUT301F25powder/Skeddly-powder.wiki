@@ -94,3 +94,18 @@
 - See Sprint 1 on [[Sprints|Sprints]]
 
 </details>
+
+<details>
+<summary>Meeting 4</summary>
+
+## Meeting #4
+
+- Date: 2025-10-29
+
+### Agenda
+- Discuss Sprint 2 and assigning user stories
+
+### Task Assignments
+- See Sprint 2 on [[Sprints|Sprints]]
+
+</details>
