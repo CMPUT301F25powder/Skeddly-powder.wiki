@@ -103,6 +103,7 @@ Unit tests, UML, etc
 <summary>Sprint 2 -- 2025-10-29 - 2025-11-05</summary>
 
 **Finish by Nov 5 before next meeting.**
+**If you work on something with someone, when you commit, make sure to [Co-Author](https://docs.github.com/en/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/creating-a-commit-with-multiple-authors) everyone!**
 
 ## @everyone tasks
 - Maintaining UML
