@@ -97,3 +97,122 @@ Unit tests, UML, etc
 - Firebase auth, database connectivity -- Adam
 
 </details>
+
+
+<details>
+<summary>Sprint 2 -- 2025-10-29 - 2025-11-05</summary>
+
+**Finish by Nov 5 before next meeting.**
+
+## @everyone tasks
+- Maintaining UML
+- JavaDocs
+- Tests on as much as we can
+
+---
+
+## Creating Events
+
+### Assigned
+- Jacky
+- Ezra
+
+### How to test it?
+- The create event view instantiates an event object and places it in the db with the proper information
+- QR Code -- either you can scan a qr code in the camera app of your phone and it automatically opens the app to the event OR we need to add a qr code scan button to the home screen and scan it there
+
+### Relevant Stories
+- As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app.
+    - As an organizer, I want to set a registration period.
+    - As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list.
+    - As an organizer I want to set the system to sample a specified number of attendees to register for the event.
+
+---
+
+## Seeing the events and joining/leaving them
+
+### Assigned
+- Adam
+- Abbas
+- Jonathan
+
+### How to test it?
+- All the events in the database show up on the homepage
+- Proper privilage assignment (edit button shows up as appropriate)
+- Join and leave button works and updates accordingly
+
+### Relevant Stories
+- As an entrant, I want to be able to see a list of events that I can join the waiting list for.
+    - Joining Events:
+        - As an entrant, I want to join the waiting list for a specific event
+        - As an entrant, I want to leave the waiting list for a specific event
+        - As an entrant, I want to be able to be sign up for an event by from the event details.
+        - As an entrant, I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up.
+            - The sign up period has to be over, someone has to decline the invitation that is sent, and then someone from the wait list has to be sampled (organizer presses sample again)
+    - Info of an event:
+        - As an entrant, I want to know how many total entrants are on the waiting list for an event.
+        - As an entrant, I want to be informed about the criteria or guidelines for the lottery selection process.
+
+---
+
+## Seeing the participants of an event
+
+### Assigned
+- Jacky
+- Ezra
+- Abbas
+
+
+### How to test it?
+- Maintain the waitinglist stuff in the db, get the fragments working that show this info
+
+### Relevant Stories
+- As an organizer I want to view the list of entrants who joined my event waiting list.
+- As an organizer I want to view a list of all chosen entrants who are invited to apply.
+- As an organizer I want to see a list of all the cancelled entrants.
+- As an organizer I want to see a final list of entrants who enrolled for the event.
+- As an organizer I want to cancel entrants that did not sign up for the event
+
+---
+
+## Notifications
+
+### Assigned:
+- Jonathan
+- Leigh
+
+### How to test it?
+- Create a test button, click it and see if you can send a notification to someone
+- See if the receiver can click accept/deny and then that result is forwarded to the sender (have a textview that updates)
+- Make sure that notification is stored in the inbox
+
+### Relevant Stories
+- As an organizer I want to send a notification to chosen entrants to sign up for events. (This is the notification that they "won" the lottery).
+    - As an entrant, I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery)
+    - As an entrant, I want to be able to accept the invitation to register/sign up when chosen to participate in an event.
+    - As an entrant, I want to be able to decline an invitation when chosen to participate in an event.
+    - As an entrant, I want to receive notification of when I am not chosen on the app (when I "lose" the lottery)
+
+---
+
+## Personal Information
+
+### Assigned
+- Adam (already been worked on since last week)
+
+### How to test it?
+- Does it show up in the database?
+- Does the app UI get updated?
+
+### Relevant Stories
+- As an entrant, I want to provide my personal information such as name, email and optional phone number in the app
+    - Login activity
+- As an entrant, I want to update information such as name, email and contact information on my profile
+    - Personal Information Edit Screen
+
+---
+
+Misc Tasks
+- Rename files and organize (Jacky)
+
+</details>
