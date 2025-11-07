@@ -112,6 +112,7 @@
 
 <details>
 <summary>Meeting 5</summary>
+
 ## Meeting #5
 
 - Date: 2025-11-05
