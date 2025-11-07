@@ -17,3 +17,5 @@ Welcome to the Skeddly-powder wiki!
 - [[Object-Oriented Design|PP3 UML]] (UML)
 - [Product Backlog](https://github.com/orgs/CMPUT301F25powder/projects/3)
 - No planned changes to UI mockups and Storyboard Sequences
+
+**Note:** GitHub Actions currently may not work with the instrumented test. However, it should function properly inside Android Studio.
