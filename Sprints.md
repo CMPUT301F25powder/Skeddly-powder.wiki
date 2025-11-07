@@ -218,3 +218,16 @@ Misc Tasks
 - Rename files and organize (Jacky)
 
 </details>
+
+
+<details>
+<summary>Sprint 3 -- 2025-11-05 - 2025-11-12</summary>
+
+**Finish up unfinished tasks from Sprint 2.**
+
+- After Friday, review codebase and identify portions that can be refactored
+- We need a good starting point for PP4
+
+Remaining half of the user stories to be discussed at a later date.
+
+</details>

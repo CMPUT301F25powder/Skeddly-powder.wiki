@@ -109,3 +109,18 @@
 - See Sprint 2 on [[Sprints|Sprints]]
 
 </details>
+
+<details>
+<summary>Meeting 5</summary>
+## Meeting #5
+
+- Date: 2025-11-05
+
+### Agenda
+- Discuss Sprint 2 and tying up loose ends for Project Part 3
+- Sprint 3 goals
+
+### Task Assignments
+- See Sprint 3 on [[Sprints|Sprints]]
+
+</details>
