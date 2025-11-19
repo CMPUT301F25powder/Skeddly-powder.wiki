@@ -125,3 +125,20 @@
 - See Sprint 3 on [[Sprints|Sprints]]
 
 </details>
+
+<details>
+<summary>Meeting 6</summary>
+
+## Meeting #6
+
+- Date: 2025-11-19
+
+### Agenda
+- Discuss Sprint 4 and assign remaining user stories
+- [UI Tracker](https://github.com/CMPUT301F25powder/Skeddly-powder/issues/64)
+- [UX Tracker](https://github.com/CMPUT301F25powder/Skeddly-powder/issues/112)
+
+### Task Assignments
+- See Sprint 4 on [[Sprints|Sprints]]
+
+</details>
