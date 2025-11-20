@@ -239,7 +239,7 @@ Remaining half of the user stories to be discussed at a later date.
 
 We need to reserve the rest of the time from Nov 26th to Dec 1st to debug, write missing javadoc, do unit tests, and finish up UML.
 
-There are 5 categories of stories remaining. Notifications, Notifications (UI Related), Organizer (Misc), and Administrator (Tools Screen).
+There are 4 categories of stories remaining. Notifications, Notifications (UI Related), Organizer (Misc), and Administrator (Tools Screen).
 
 ## Summary
 
