@@ -235,6 +235,109 @@ Remaining half of the user stories to be discussed at a later date.
 <details>
 <summary>Sprint 4 -- 2025-11-19 - 2025-11-26</summary>
 
+**Finish by Nov 26 (before next meeting)**
 
+We need to reserve the rest of the time from Nov 26th to Dec 1st to debug, write missing javadoc, do unit tests, and finish up UML.
+
+There are 5 categories of stories remaining. Notifications, Notifications (UI Related), Organizer (Misc), and Administrator (Tools Screen).
+
+## Summary
+
+Abbas
+- [Notifications](#notifications-1)
+- [Administrator (Tools Screen)](#administrator-tools-screen)
+
+Adam
+- [Administrator (Tools Screen)](#administrator-tools-screen)
+- As an entrant, I want to filter events based on my interests and availability.
+
+Ezra
+- [Organizer (Misc)](#organizer-misc)
+
+Jacky
+- [Notifications](#notifications-1)
+
+Jonathan
+- [Notifications](#notifications-1)
+- As an entrant, I want to delete my profile if I no longer wish to use the app.
+    - Can delete references using Firebase function.
+
+Leigh
+- [Notifications (UI Related)](#notifications-ui-related)
+
+
+## Details
+
+### Notifications
+
+#### Assigned
+- Abbas
+- Jacky
+- Jonathan
+
+#### Tasks
+- Overhaul to store and retrieve notifications via queries
+- Send notifications by simply adding to the collection and set recipient to the correct user id
+
+#### Related Stories:
+- As an entrant, I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery)
+- As an entrant, I want to receive notification of when I am not chosen on the app (when I "lose" the lottery)
+- As an entrant, I want to opt out of receiving notifications from organizers and admins
+- As an entrant, I want to be able to accept the invitation to register/sign up when chosen to participate in an event.
+- As an entrant, I want to be able to decline an invitation when chosen to participate in an event.
+- As an entrant, I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up.
+- As an organizer, I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation.
+- As an organizer, I want to send a notification to chosen entrants to sign up for events. (This is the notification that they "won" the lottery.)
+
+---
+
+### Notifications (UI Related)
+
+#### Assigned
+- Leigh
+
+#### Tasks
+- UI needs additions to be able to send general notifications to people on the waiting list and final list (maybe some kind of popup?)
+
+#### Related Stories
+- As an organizer I want to send notifications to all entrants on the waiting list
+- As an organizer I want to send notifications to all selected entrants
+- As an organizer I want to send a notification to all cancelled entrants
+
+---
+
+### Organizer (Misc)
+
+#### Assigned
+- Ezra
+
+#### Tasks
+- Map FAB on the Participants page
+- Shows a map and places pins as indicated by all the ticket objects
+
+#### Related Stories
+- As an organizer I want to see on a map where entrants joined my event waiting list from.
+- As an organizer I want to export a final list of entrants who enrolled for the event in CSV format.
+
+---
+
+### Administrator (Tools Screen)
+
+#### Assigned
+- Abbas
+- Adam
+
+#### Tasks
+- Hook up the Tools section for admins with the needed functionality
+
+#### Related Stories
+- As an administrator, I want to be able to browse events.
+- As an administrator, I want to be able to browse profiles.
+- As an administrator, I want to be able to browse images that are uploaded so I can remove them if necessary.
+- As an administrator, I want to be able to remove events.
+- As an administrator, I want to be able to remove profiles.
+- As an administrator I want to remove organizers that violate app policy.
+- As an administrator, I want to be able to remove images.
+- As an administrator, I want to review logs of all notifications sent to entrants by organizers.
 
 </details>
