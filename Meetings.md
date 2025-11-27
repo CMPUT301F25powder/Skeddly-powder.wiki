@@ -143,3 +143,18 @@
 - See Sprint 4 on [[Sprints|Sprints]]
 
 </details>
+
+<details>
+<summary>Meeting 7</summary>
+
+## Meeting #7
+
+- Date: 2025-11-26
+
+### Agenda
+- Discuss Sprint 5. Need to implement remaining features. Tidy, clean up, and polish. Tests and UML need to be done.
+
+### Task Assignments
+- See Sprint 5 on [[Sprints|Sprints]]
+
+</details>

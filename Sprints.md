@@ -341,3 +341,41 @@ Leigh
 - As an administrator, I want to review logs of all notifications sent to entrants by organizers.
 
 </details>
+
+<details>
+<summary>Sprint 5 -- 2025-11-26 - 2025-12-01</summary>
+
+**Finish by this Friday night. Try to reserve weekend for UML & Tests.**
+
+## Assignments
+
+### Abbas
+- Event History
+- Only show joinable events on the home screen
+    - Event history and my events can show all of them
+
+### Adam
+- Filtering Events
+- Event View Info Screen Updates
+    - What is the registration period?
+    - Categories run off the side of the screen if too long
+- When you edit an event, if you click home on the nav bar, it doesn't work
+
+### Jacky
+- Push Notifications & Firebase Functions
+
+### Jonathan
+- Send Notifications in Participants
+
+### Ezra
+- Export CSV
+- Event Title runs off the side of the screen
+- An outline around view info on an event card
+- Create Event Overhaul
+    - Why can I not create an event?
+
+### Leigh
+- Notification settings UI
+- Animations when navigating between fragments and areas of the app
+
+</details>
