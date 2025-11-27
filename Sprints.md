@@ -361,18 +361,18 @@ Leigh
     - Categories run off the side of the screen if too long
 - When you edit an event, if you click home on the nav bar, it doesn't work
 
-### Jacky
-- Push Notifications & Firebase Functions
-
-### Jonathan
-- Send Notifications in Participants
-
 ### Ezra
 - Export CSV
 - Event Title runs off the side of the screen
 - An outline around view info on an event card
 - Create Event Overhaul
     - Why can I not create an event?
+
+### Jacky
+- Push Notifications & Firebase Functions
+
+### Jonathan
+- Send Notifications in Participants
 
 ### Leigh
 - Notification settings UI
