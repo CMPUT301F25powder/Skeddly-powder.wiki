@@ -18,7 +18,8 @@ Welcome to the Skeddly-powder wiki!
 - [Product Backlog](https://github.com/orgs/CMPUT301F25powder/projects/3)
 - No planned changes to UI mockups and Storyboard Sequences
 
-**Note:** GitHub Actions currently may not work with the instrumented test. However, it should function properly inside Android Studio.
+**Note:** Instrumentation tests were done via github actions, they all pass in the main branch as shown in the README.
+
 
 # Project Part 4 Deliverables
 
