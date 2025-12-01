@@ -19,3 +19,12 @@ Welcome to the Skeddly-powder wiki!
 - No planned changes to UI mockups and Storyboard Sequences
 
 **Note:** GitHub Actions currently may not work with the instrumented test. However, it should function properly inside Android Studio.
+
+# Project Part 4 Deliverables
+
+- Code base, and tests present within repo
+- [Javadoc Pages](https://cmput301f25powder.github.io/Skeddly-powder/)
+- [Object-Oriented Design](https://github.com/CMPUT301F25powder/Skeddly-powder/wiki/PP4-UML) (UML)
+- [Product Backlog](https://github.com/orgs/CMPUT301F25powder/projects/3)
+
+See the [wiki](https://github.com/CMPUT301F25powder/Skeddly-powder/wiki) for full details.
